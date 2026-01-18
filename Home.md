@@ -11,4 +11,4 @@ The cognitive resources unlocked by productive mass collaboration on this platfo
 
 If Apollo becomes capable of consistently rational, open and well-informed judgment, then it will gain public trust as it consistently makes good predictions. Many disagreements could be resolved by deferring to Apollo, ultimately resulting in much better-decision making on a large scale.
 
-Thank you for reading this introduction. Please find further details, clarifications and answers below. If you find this interesting check out the platform at [mindofapollo.org](https://mindofapollo.org/) and join our [Discord](https://discord.gg/3hhhD4tK9h).
+Thank you for reading this introduction. Please find further details, clarifications and answers on other pages of this wiki. If you find this interesting check out the platform at [mindofapollo.org](https://mindofapollo.org/) and join our [Discord](https://discord.gg/3hhhD4tK9h).
