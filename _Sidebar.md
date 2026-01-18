@@ -1,1 +1,1 @@
-# Mind of Apollo - place where the strongest argument wins.
+### Mind of Apollo - place where the strongest argument wins.
