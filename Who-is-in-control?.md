@@ -4,7 +4,7 @@ The code is open-source and freely available on [GitHub](https://github.com/vdzk
 ### Content
 Entries are not owned by anyone, similar to how no one owns a Wikipedia article. Every editor can edit any entry (arguments, statements, definitions, etc.). Practically anyone is free to be an editor, so long as they make an account and follow the rules. As with the code, the live [database dumps](https://static.mindofapollo.org/backups/) are also freely available and can be used to create a separate branch.
 
-### Scoring
+### Scoring rules
 
 ### Funding
 
