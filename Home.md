@@ -1,5 +1,3 @@
-# Mind of Apollo project
-
 Mind of Apollo is an open-source, collaboratively edited website hosting a network of arguments. They are scored, but not by a popular vote, judges or AI. How then? First, here is how the arguments are organized:
 
 <img width="328" height="311" alt="Argument structure (2)" src="https://github.com/user-attachments/assets/d95f683b-a668-4f66-8955-2ee1beb20346" />
