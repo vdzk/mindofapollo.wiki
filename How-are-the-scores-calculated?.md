@@ -1,3 +1,0 @@
-The algorithm that derives scores is currently not very sophisticated and likely to result in issues like double-counting. In the future this will likely be refined, or if not, I will likely switch to a user-based scoring system that guides users to largely follow the algorithm in most cases.
-
-For now, you can get some intuition for how the argument scores are rolled up into statement scores by using [confidence calculator](https://mindofapollo.org/confidence-calculator) and for more details you can join [the discord](https://discord.gg/x23ycnckHN).
